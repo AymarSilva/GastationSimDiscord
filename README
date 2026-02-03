@@ -1,37 +1,136 @@
-# 🤖 Discord Bot - Projeto Engenharia de Software
+# 🤖 Discord Bot — Projeto de Engenharia de Software
 
-<p align="center">
-  <img src="https://img.shields.io" alt="Java">
-  <img src="https://img.shields.io" alt="Maven">
-  <img src="https://img.shields.io" alt="DDD">
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
+![DDD](https://img.shields.io/badge/DDD-Domain--Driven%20Design-blue?style=for-the-badge)
+![Discord](https://img.shields.io/badge/Discord%20Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
-Este projeto foi desenvolvido como requisito para a conclusão da disciplina de **Engenharia de Software**, aplicando ALGUNS dos conceitos de **Domain-Driven Design (DDD)**.
+---
+
+## 📌 Sobre o Projeto
+
+Este projeto consiste em um **bot para Discord** desenvolvido como requisito para a conclusão da disciplina de **Engenharia de Software**.
+
+O foco principal foi aplicar, de forma **prática e didática**, alguns conceitos fundamentais de **Domain-Driven Design (DDD)**, buscando:
+
+* Separação clara de responsabilidades
+* Organização do código por domínio
+* Maior legibilidade e manutenibilidade
+* Aproximação entre regras de negócio e implementação
+
+> ⚠️ **Observação:** o projeto não tem como objetivo aplicar *todos* os padrões do DDD de forma completa, mas sim demonstrar o entendimento e a aplicação dos conceitos mais relevantes dentro do escopo acadêmico.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+* **Java** — Linguagem principal do projeto
+* **Maven** — Gerenciamento de dependências e build
+* **JDA (Java Discord API)** — Integração com a API do Discord
+* **Domain-Driven Design (DDD)** — Organização e modelagem do domínio
+* **Dotenv (.env)** — Gerenciamento seguro de variáveis de ambiente
+
+---
 
 ## 🚀 Guia de Instalação e Execução
 
-Siga rigorosamente as etapas abaixo:
+Siga **rigorosamente** os passos abaixo para executar o bot corretamente.
 
-### 1. Configuração no Portal do Discord
-1. Acesse o [Discord Developer Portal](https://discord.com).
-2. Crie uma aplicação e, na seção **Bot**, habilite as **Privileged Gateway Intents**:
-   *   `GUILD_MESSAGES`
-   *   `MESSAGE_CONTENT`
-3. Gere e copie o **Bot Token**.
+### 1️⃣ Configuração no Portal do Discord
 
-### 2. Variáveis de Ambiente
-Para manter a segurança (boas práticas), os segredos não são enviados ao repositório:
-1. Localize o arquivo `.env.example` na raiz.
-2. **Renomeie** para `.env`.
-3. Insira seu token na env variável:
+1. Acesse o **Discord Developer Portal**:
+   👉 [https://discord.com/developers/applications](https://discord.com/developers/applications)
+2. Crie uma nova **Application**.
+3. Acesse a aba **Bot**.
+4. Habilite as **Privileged Gateway Intents**:
+
+   * `GUILD_MESSAGES`
+   * `MESSAGE_CONTENT`
+5. Gere e copie o **Bot Token**.
+
+---
+
+### 2️⃣ Configuração das Variáveis de Ambiente
+
+Por boas práticas de segurança, o token do bot **não é versionado**.
+
+1. Na raiz do projeto, localize o arquivo:
+
+   ```
+   .env.example
+   ```
+2. Renomeie para:
+
+   ```
+   .env
+   ```
+3. Insira o token do bot:
+
+   ```
    TOKEN_BOT=seu_token_aqui
+   ```
 
-### 3. Build do Projeto
-No terminal, na pasta raiz do projeto, execute:
+---
 
+### 3️⃣ Build do Projeto
+
+No terminal, dentro da pasta raiz do projeto, execute:
+
+```bash
 mvn clean package
+```
 
-### 4. Execução
-Após o build, execute o arquivo gerado na pasta target:
+Esse comando irá:
 
+* Baixar as dependências
+* Compilar o projeto
+* Gerar o arquivo `.jar` na pasta `target`
+
+---
+
+### 4️⃣ Execução do Bot
+
+Após o build, execute o `.jar` gerado:
+
+```bash
 java -jar target/xx-1.0-wDependencies.jar
+```
+
+Se tudo estiver correto, o bot irá:
+
+* Conectar ao Discord
+* Ficar online no servidor configurado
+
+---
+
+## ✅ Requisitos
+
+* **Java JDK 17** ou superior
+* **Maven** instalado e configurado
+* Conta no **Discord** com permissão para adicionar bots a um servidor
+
+---
+
+## 📖 Conceitos de Engenharia de Software Aplicados
+
+* Separação de camadas
+* Baixo acoplamento
+* Alta coesão
+* Modelagem orientada ao domínio
+* Boas práticas de segurança (uso de `.env`)
+
+---
+
+## 📜 Licença
+
+Este projeto foi desenvolvido **exclusivamente para fins acadêmicos**.
+
+Sinta-se livre para estudar, adaptar e evoluir o código 🚀
+
+---
+
+## 👨‍💻 Autor
+
+Projeto desenvolvido como parte da disciplina de **Engenharia de Software**.
+
+Se tiver sugestões ou melhorias, fique à vontade para contribuir 🙂
