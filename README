@@ -1,0 +1,37 @@
+# 🤖 Discord Bot - Projeto Engenharia de Software
+
+<p align="center">
+  <img src="https://img.shields.io" alt="Java">
+  <img src="https://img.shields.io" alt="Maven">
+  <img src="https://img.shields.io" alt="DDD">
+</p>
+
+Este projeto foi desenvolvido como requisito para a conclusão da disciplina de **Engenharia de Software**, aplicando ALGUNS dos conceitos de **Domain-Driven Design (DDD)**.
+
+## 🚀 Guia de Instalação e Execução
+
+Siga rigorosamente as etapas abaixo:
+
+### 1. Configuração no Portal do Discord
+1. Acesse o [Discord Developer Portal](https://discord.com).
+2. Crie uma aplicação e, na seção **Bot**, habilite as **Privileged Gateway Intents**:
+   *   `GUILD_MESSAGES`
+   *   `MESSAGE_CONTENT`
+3. Gere e copie o **Bot Token**.
+
+### 2. Variáveis de Ambiente
+Para manter a segurança (boas práticas), os segredos não são enviados ao repositório:
+1. Localize o arquivo `.env.example` na raiz.
+2. **Renomeie** para `.env`.
+3. Insira seu token na env variável:
+   TOKEN_BOT=seu_token_aqui
+
+### 3. Build do Projeto
+No terminal, na pasta raiz do projeto, execute:
+
+mvn clean package
+
+### 4. Execução
+Após o build, execute o arquivo gerado na pasta target:
+
+java -jar target/xx-1.0-wDependencies.jar
